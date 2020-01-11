@@ -8,7 +8,7 @@ scriv noe random i feltene
 ![fyll inn felter](https://i.imgur.com/QX3rnIU.png)
 
 så trykk f12 får å åpne utviklerverktøy i nettleseren. deretter velg nettverk. 
-det skal se utt som bildet under
+det skal se ut som bildet under
 ![network tab](https://i.imgur.com/yQXWQil.png)
 
 huk av der det står "preserve log", og klikk registrer. dette gjør vi så vi kan se hvor ting sendes og hva variablene vi skal jobbe med i scriptet må hete.
