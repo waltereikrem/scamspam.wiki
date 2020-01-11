@@ -1,7 +1,7 @@
 # Så her er et python script til å ta hevn på "slemme datamenn".
 
 ### Step 1.
-last ned python scriptet. og les comments.
+last ned python scriptet via kode tabben til venstre over wikien her. og les comments.
 
 ### Step 2.
 scriv noe random i feltene
